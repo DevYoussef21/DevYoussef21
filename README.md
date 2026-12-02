@@ -48,15 +48,13 @@ I'm a Front-End Developer who enjoys turning designs into clean, responsive, and
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=DevYoussef21&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevYoussef21&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a" />
+  <img height="170" src="https://githubreadmestatsfast.vercel.app/api?username=DevYoussef21&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a" />
+  <img height="170" src="https://githubreadmestatsfast.vercel.app/api/top-langs/?username=DevYoussef21&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DevYoussef21&theme=tokyonight&hide_border=true&background=0f172a" />
+  <img src="https://streak-stats.demolab.com/?user=DevYoussef21&theme=tokyonight&hide_border=true&background=0f172a" />
 </p>
-
----
 
 ## 🚀 Featured Projects
 
